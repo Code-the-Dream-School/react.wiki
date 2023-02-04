@@ -95,11 +95,11 @@ Many companies use TypeScript with their React applications so it would be a gre
 **Software testing is the process of evaluating and verifying that a software product or application does what it is supposed to do. The benefits of testing include preventing bugs, reducing development costs, and improving performance.**
 
 **There are many different types of software testing:**
-*** _Unit testing: _Validating that each software unit performs as expected. A unit is the smallest testable component of an application.**
-*** _Integration testing:_ Ensuring that software components or functions operate together.**
-*** _End-to-end testing (E2E):  _This type of testing approach starts from the end user’s perspective and simulates a real-world scenario.  **
-*** _Performance testing: _Testing how the software performs under different workloads. Load testing, for example, is used to evaluate performance under real-life load conditions.**
-*** **Usability testing: **Validating how well a customer can use a system or web application to complete a task.**
+* **_Unit testing:_** Validating that each software unit performs as expected. A unit is the smallest testable component of an application.
+* **_Integration testing:_** Ensuring that software components or functions operate together.
+* **_End-to-end testing (E2E):_** This type of testing approach starts from the end user’s perspective and simulates a real-world scenario.  
+* **_Performance testing:_** Testing how the software performs under different workloads. Load testing, for example, is used to evaluate performance under real-life load conditions.
+* **_Usability testing:_** Validating how well a customer can use a system or web application to complete a task.
 
 ![Testing Pyramid](https://github.com/Code-the-Dream-School/common-instructions/blob/main/testingPyramid.png)
 
