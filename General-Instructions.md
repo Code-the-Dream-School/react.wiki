@@ -1,72 +1,124 @@
-## Project Setup
+## Assignment Repo Setup
 
-1. Fork [this GitHub repository](https://github.com/Code-the-Dream-School/react) to create your own working version
-2. After completing the steps, you should be directed to your forked GitHub repository
-3. Click the "Code" button and copy the URL for your repository
+*Note: Setup is also covered in lesson 1.1*
+
+1. In GitHub, create your own repository in GitHub with the name `react-todo`
+2. Click the "Code" button and copy the URL for your repository
+3. In your local development environment, open up your terminal in the location where you want your project to reside.
 4. Clone this repository so that the code is available on your local machine:
 
-> Hint: Run this command from the directory where you want to store your code
-
-> Note: Replace `<url>` with the URL you copied in the previous step
-
-```
+```bash
 git clone <url>
 ```
 
-5. Navigate to the directory you just cloned in your terminal:
+*Note: replace `<url>` with the URL you copied in the previous step*
 
-```
-cd react-bald-eagle
+5. Navigate to the directory you just cloned in your terminal with the following command:
+
+```bash
+cd react-todo
 ```
 
 ## Before each Lesson
 
-Merge your pull request from the previous lesson (if you haven't already):
+1. On GitHub, merge your pull request on from the previous lesson into `main`.
 
-[View tutorial](https://github.com/Code-the-Dream-School/common-instructions/blob/main/common/how-to-merge.md)
+**[View tutorial on how to merge](https://github.com/Code-the-Dream-School/common-instructions/blob/main/common/how-to-merge.md)**
 
-Checkout your main branch and pull changes:
+2. In your local development environment, checkout your main branch and pull changes:
 
-    git checkout main
-    git pull
+```bash
+git checkout main
+git pull
+```
 
-Create a new local branch to work on separate from the `main` branch:
+3. Create a new branch for the lesson:
 
-> Note: Replace `<branch>` with your new branch name (ex. `lesson-1-1`)
+```bash
+git checkout -b <branch>
+```
 
-    git checkout -b <branch>
+*Note: Replace `<branch>` with your new branch name (ex. `lesson-1-1`)*
 
-Now, open the project directory in your code editor and begin the lesson.
+4. Open the project directory in your code editor and begin the lesson.
 
 ## After each Lesson
 
-Check the status of your local repository to double-check the changes you made:
+1. Make sure application works in browser before submission.
+2. Perform code cleanup:
 
-    git status
+- [ ] remove any private comments, commented-out code
+- [ ] ensure formatting (indentation, spaces around brackets, etc.) is consistent
 
-Stage the file(s) that you edited:
+3. Check the status of your local repository to double-check the changes you made:
 
-    git add .
+```bash
+git status
+```
 
-Check the status again and notice that the changes from before are now staged:
+4. Stage the file(s) that you edited:
 
-    git status
+```bash
+git add .
+```
 
-Create a commit for the changes you made and add a message describing the changes you made:
+5. Check the status again and notice that the changes from before are now staged:
 
-> Note: Replace `<message>` with your message
+```bash
+git status
+```
 
-    git commit -m "<message>"
+6. Create a commit for the changes you made and add a message describing the changes you made:
 
-Push your commit to the remote repository (visible in GitHub):
+*Note: Replace `<message>` with your message*
 
-    git push
+```bash
+git commit -m "<message>"
+```
 
-Check the log to make sure your commit has been published:
+7. Push your commit to the remote repository (visible in GitHub):
 
-    git log --oneline
+```bash
+git push
+```
 
-Create a pull request and submit:
+8. Check the log to make sure your commit has been published:
 
-[View instructions](https://github.com/Code-the-Dream-School/common-instructions/blob/main/common/how-to-pull-request-sq2-link.md)
+```
+git log --oneline
+```
 
+9. Go to the repo in GitHub and create a pull request.
+
+10. Copy the link of the pull request in the browser's URL bar and keep handy for assignment submission. The structure of the link should resemble:
+
+```text
+                  |username      |repo name          |contains "pull" in URL
+https://github.com/starstudent123/ctd-react-albatross/pull/18
+```
+
+*Note: PRs increment so the number does not represent the lesson number. The example above is the 18th PR opened on that repo.*
+
+[Visual instructions to create PR](https://github.com/Code-the-Dream-School/common-instructions/blob/main/common/how-to-pull-request-sq2-link.md)
+
+## Common Mistakes
+
+A common occurrence is that students open PRs on original class repo:
+
+```text
+INCORRECT: wrong repo
+
+                  |should not contain CTD GitHub org name
+https://github.com/Code-the-Dream-School/ctd-react-albatross/pull/51
+```
+
+Another common mistake is submitting links that are not to a PR:
+
+```text
+INCORRECT: wrong types of links; not PRs
+
+https://github.com/starstudent123/ctd-react-albatross 
+https://github.com/starstudent123/ctd-react-albatross/tree/main/src
+https://github.com/starstudent123/ctd-react-albatross/blob/main/src/App.js
+
+```
