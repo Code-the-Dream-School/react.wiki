@@ -53,6 +53,6 @@ Each lesson is an individual assignment, but you will work out of the same repos
 
 | Week # | Week Start Date | Week End Date | Lesson |
 | --- | --- | --- | --- |
-| 17 |  |  | **Final Project Work Completion**<br/>[Lesson 5.1 Instructions](https://learn.codethedream.org/react-js-final-project-rubric/)<br/>[Final Project Grading Rubric](https://github.com/Code-the-Dream-School/react/wiki/Grading-Rubric)|
+| 17 |  |  | **Final Project Work Completion**<br/>[Final Project Grading Rubric](https://github.com/Code-the-Dream-School/react/wiki/Grading-Rubric)|
 |    |  |  | **Final Project Presentations**<br/>2 nights of presentations, time TBD |
 |    |  |  | **Practicum**<br/>8 week small group project
