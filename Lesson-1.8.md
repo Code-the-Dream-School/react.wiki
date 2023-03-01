@@ -16,7 +16,7 @@ A class component has access to component lifecycle methods such as ComponentDid
 
 For example, when the user lands on the page, the component is mounted, then as the states updates, the component is also updated, and, finally, the component is unmounted when the user leaves the page.
 
-**_But what about functional components?_**
+***But what about functional components?***
 
 The `useEffect` hook gives you the ability to run code after a function component has rendered. By default it runs after render and after each update. This default behavior has particularly nasty consequences when writing a `useEffect` that could trigger a render. For example, your `useEffect` triggers a render, the component renders, and
 `useEffect` runs again - causing an **infinite loop**.
@@ -154,7 +154,7 @@ const postTodo = async (todo) => {
 
 ## Now put it into action
 
-**_Note that this code will not be the same as the examples above. _**
+***Note that this code will not be the same as the examples above.***
 
 ### Setup Airtable
 
@@ -207,8 +207,8 @@ REACT_APP_TABLE_NAME="Default"
   - [ ] replace the contents of the useEffect with a call to `fetchData()`
   - [ ] Inside the `fetchData` function, declare an empty object variable named `options`
     - [ ] add a `method` key with the value 'GET'
-    - [ ] add a `headers` key with an object `{Authorization: `Bearer ${process.env.REACT_APP_AIRTABLE_API_KEY}}`
-  - [ ] create a new variable `url` and set it to <pre>\`https://api.airtable.com/v0/${process.env.REACT_APP_AIRTABLE_BASE_ID}/${process.env.REACT_APP_TABLE_NAME}\`</pre>
+    - [ ] add a `headers` key with an object `{Authorization:`Bearer ${process.env.REACT_APP_AIRTABLE_API_KEY}}`
+  - [ ] create a new variable `url` and set it to <pre>\`<https://api.airtable.com/v0/${process.env.REACT_APP_AIRTABLE_BASE_ID}/${process.env.REACT_APP_TABLE_NAME}\>`</pre>
   - [ ] set up a try/catch statement after `options`
   - [ ] in the `try` block:
     - [ ] add a const `response` that awaits `fetch`. Pass in `url` and `options` as arguments for the fetch.
@@ -229,7 +229,7 @@ REACT_APP_TABLE_NAME="Default"
 
 - [ ] Add a POST feature to add todos to the Airtable API.
 
-One detail to note with the code above is that we are using the id off of the todo entry from Airtable. We are no longer using our own `Date.now()` to set todo ids. To account for this, you will have to send the new todo title to the Airtable API. When it hits, Airtable will immediatly send back a response containing the new todo including an id. You then use this data to add the todo to the todo list.
+One detail to note with the code above is that we are using the id off of the todo entry from Airtable. We are no longer using our own `Date.now()` to set todo ids. To account for this, you will have to send the new todo title to the Airtable API. When it hits, Airtable will immediately send back a response containing the new todo including an id. You then use this data to add the todo to the todo list.
 
 ```mermaid
 sequenceDiagram;
@@ -246,6 +246,6 @@ setTodoList()--xtodoList component: re-renders
 {"id":"recu7AWDntmBYNkSI","createdTime":"2023-03-01T11:41:20.000Z","fields":{"title":"make lunch"}}
 ```
 
-⚠️*This diagram omits JSON tasks (parse, stringify) and other basic coding tasks*
+⚠️ ***This diagram omits JSON tasks (parse, stringify) and other basic coding tasks***
 
 This approach, called a "pessimistic rendering". So called, because we are waiting to ensure that we have good data to work with before we update our user interface- we are not assuming that the api call is going to be processed by the server 100% of the time. I encourage you to take this approach first and then do some research into "optimistic vs pessimistic rendering" for your final project. See if you can figure out how to make an intermediate step of adding the todo to the list but removing it if there are any problems saving it on Airtable.
