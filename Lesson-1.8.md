@@ -229,6 +229,23 @@ REACT_APP_TABLE_NAME="Default"
 
 - [ ] Add a POST feature to add todos to the Airtable API.
 
-One detail to note with the code above is that we are using the id off of the todo entry from Airtable. We are no longer using our own `Date.now()` to set todo ids. To account for this, you will have to send the new todo title to the Airtable API. When it hits, Airtable will immediatly send back a response containing the new todo including the id. You then use this data to add the todo to the todo list.
+One detail to note with the code above is that we are using the id off of the todo entry from Airtable. We are no longer using our own `Date.now()` to set todo ids. To account for this, you will have to send the new todo title to the Airtable API. When it hits, Airtable will immediatly send back a response containing the new todo including an id. You then use this data to add the todo to the todo list.
+
+```mermaid
+sequenceDiagram;
+todo form -->>addTodo(): submit event
+addTodo()->>fetch(POST): "make lunch" (todo.title)
+fetch(POST)-)API: '{"fields":{"title":"make lunch"}}'
+API-)addTodo(): success response with todo payload (see below)
+addTodo()-)setTodoList(): {id: resp.id, title: resp.Fields.title}
+setTodoList()--xtodoList component: re-renders
+```
+
+```javascript
+// example Airtable API response payload
+{"id":"recu7AWDntmBYNkSI","createdTime":"2023-03-01T11:41:20.000Z","fields":{"title":"make lunch"}}
+```
+
+⚠️*This diagram omits JSON tasks (parse, stringify) and other basic coding tasks*
 
 This approach, called a "pessimistic rendering". So called, because we are waiting to ensure that we have good data to work with before we update our user interface- we are not assuming that the api call is going to be processed by the server 100% of the time. I encourage you to take this approach first and then do some research into "optimistic vs pessimistic rendering" for your final project. See if you can figure out how to make an intermediate step of adding the todo to the list but removing it if there are any problems saving it on Airtable.
