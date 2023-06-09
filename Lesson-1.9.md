@@ -1,5 +1,5 @@
 This lesson will teach you the following:
-* React Router
+* React Router (a third-party library which you'll learn more about in the next lesson, Lesson 2.1)
 
 ## Instructions
 ### Overview
@@ -30,8 +30,9 @@ Read documentation: https://reactrouter.com/web/guides/quick-start
 - [ ] Import `BrowserRouter`, `Routes`, and `Route` from `react-router-dom`
 - [ ] Wrap existing JSX within new `BrowserRouter` component
 - [ ] Inside `BrowserRouter`, wrap existing JSX within new `Routes` component
-- [ ] Inside `Routes`, wrap existing JSX within new `Route` component with prop `path` equal to the root path (`"/"`) and prop `exact`
-     - note: the `path` prop will match any url that starts with the given string, so "/" will match all other urls ("/one", "/one/two", and so on) unless we specify that it must be an exact match using the `exact` prop
+- [ ] Inside `Routes`, wrap existing JSX within new `Route` component with prop `path` equal to the root path (`"/"`) 
+     - **NOTE:** In React Router v5 and below, one must provide the `exact` property on a Route component in order to match the provided path exactly (example: `<Route path="/myRoute" ...>` matches `http://localhost:3000/myRoute` and only that url path). Without the `exact` property, the path will match *any url that starts with the given string* (example: the path `/` will match all other urls, including `/one`, `/one/two`, and so on)
+        - In React Router V6, the exact property is no longer required and paths are matched exactly by default. Instead, you may use the wildcard `*` to match any descendant routes. Read more about the differences between V5 and V6 in the [migration guide](https://reactrouter.com/en/main/upgrading/v5#refactor-custom-routes)
 - [ ] Run your application and view in browser
      - [ ] Verify that your Todo List still appears correctly
 ### Add New Route
