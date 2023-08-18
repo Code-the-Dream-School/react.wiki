@@ -123,7 +123,7 @@ The repository to fork is: https://github.com/Code-the-Dream-School/ctd-react-nu
 
 Once you have forked it and cloned locally make sure that the application runs by running the following commands if you are using `yarn`:
 
-> If you are using `npm` just replace `yarn` with `npm` and run the same commands.
+**NOTE: If you are using `npm` just replace `yarn` with `npm` and run the same commands.**
 
      yarn install
      yarn start
