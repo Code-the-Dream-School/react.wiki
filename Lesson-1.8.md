@@ -65,7 +65,7 @@ When a user lands on our page, we want to call the API. In other words, we want 
 
 **Note:** We will use the use-case of connecting and writing to the Airtable API in our examples:
 
-We connect to the API with the proper key and authorization via the Fetch API. Responding to server error(s) are handled by the try/catch but if there is a 4xx client error, checking the **response.ok** property tells us if the response was successful or not.
+We connect to the API with a unique token to authorize the Fetch API. Responding to server error(s) are handled by the try/catch but if there is a 4xx client error, checking the **response.ok** property tells us if the response was successful or not.
 
 After fetching the response object, we first need to convert the data stream to JSON with **response.json()**. We must retain the **id** field returned by the Airtable API so it can be used for CRUD operations such as writing, updating and deleting.
 
@@ -83,7 +83,7 @@ After retrieving the data it can them be used in local state of whichever compon
         const response = await
            fetch(`https://api.airtable.com/v0/${process.env.REACT_APP_AIRTABLE_BASE_ID}/Default`, {
                headers: {
-                 'Authorization': `Bearer ${API_KEY}`
+                 'Authorization': `Bearer ${API_TOKEN}`
               }
            });
 
@@ -131,7 +131,7 @@ const postTodo = async (todo) => {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
-          Authorization: `Bearer ${REACT_APP_AIRTABLE_API_KEY}`,
+          Authorization: `Bearer ${REACT_APP_AIRTABLE_API_TOKEN}`,
         },
         body: JSON.stringify(airtableData),
       }
@@ -171,21 +171,18 @@ const postTodo = async (todo) => {
 1. Open code editor
 2. Create a new file named `.env.local` in the root directory
 
-> "dotenv" files use the syntax `VARIABLE=value` to add add key-value pairs of data available to an application at runtime. In the case of React applications scaffolded with Create-React-App(CRA) variable keys prefixed with "REACT_APP" are available for developers to reference inside of their application. See [Adding Custom Environment Variables](https://create-react-app.dev/docs/adding-custom-environment-variables/) in the Create-React-App documentation for more details.
+> "dotenv" files use the syntax `VARIABLE=value` to add key-value pairs of data available to an application at runtime. In the case of React applications scaffolded with Create-React-App(CRA) variable keys prefixed with "REACT_APP" are available for developers to reference inside of their application. See [Adding Custom Environment Variables](https://create-react-app.dev/docs/adding-custom-environment-variables/) in the Create-React-App documentation for more details.
 
-### Generate Airtable API Key
+### Generate Airtable API Token
 
-1. Navigate to [https://airtable.com/account](https://airtable.com/account).
-2. Click "Generate API Key".
-3. Copy the key from the input field.
-4. Open `.env.local`.
-5. Create a new variable named `REACT_APP_AIRTABLE_API_KEY`.
-6. Paste the key as its value.
+1. Navigate to [https://airtable.com/account](https://airtable.com/account) and create a new token. If you have any tokens already assigned to the base, we recommend deleting your old ones first. Make sure your scope includes "data.records:read" and "data.records:write" and your access is to your table that you made according to assignment 1.8 instructions above. Once you save, it will give you a token for you copy. **NOTE: It will only show once unless you regenerate a key which will give you a different one.**
+2. Open `.env.local`.
+3. Create a new variable named `REACT_APP_AIRTABLE_API_TOKEN`.
+4. Paste the token as its value.
 
 ### Connect to Airtable API
 
-1. Back in Airtable, click "Help" button.
-2. Click "API Documentation" link.
+1. Back in Airtable, click "Web API Documentation" link on the left side menu then click on the table you made.
 3. Copy the "Base ID".
 4. Open `.env.local`.
 5. Create a new variable named `REACT_APP_AIRTABLE_BASE_ID`.
@@ -195,7 +192,7 @@ const postTodo = async (todo) => {
 At this point, you should have a `dotenv` file that resembles:
 
 ```text
-REACT_APP_AIRTABLE_API_KEY="super_secret_value"
+REACT_APP_AIRTABLE_API_TOKEN="super_secret_value"
 REACT_APP_AIRTABLE_BASE_ID="super_secret_value"
 REACT_APP_TABLE_NAME="Default"
 ```
@@ -207,7 +204,7 @@ REACT_APP_TABLE_NAME="Default"
   - [ ] replace the contents of the useEffect with a call to `fetchData()`
   - [ ] Inside the `fetchData` function, declare an empty object variable named `options`
     - [ ] add a `method` key with the value 'GET'
-    - [ ] add a `headers` key with an object `{Authorization:`Bearer ${process.env.REACT_APP_AIRTABLE_API_KEY}}`
+    - [ ] add a `headers` key with an object `{Authorization:`Bearer ${process.env.REACT_APP_AIRTABLE_API_TOKEN}}`
   - [ ] create a new variable `url` and set it to <pre>\`<https://api.airtable.com/v0/${process.env.REACT_APP_AIRTABLE_BASE_ID}/${process.env.REACT_APP_TABLE_NAME}\>`</pre>
   - [ ] set up a try/catch statement after `options`
   - [ ] in the `try` block:
