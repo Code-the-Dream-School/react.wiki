@@ -6,7 +6,9 @@ This lesson will teach you the following:
 - JSX in React
 - Lists in React
 
-### Overview
+***
+
+## Overview
 
 This first lesson is an introduction to React. We are going to be setting up our development environment, learning what React components and JSX are and then finally creating a list component.
 
@@ -47,23 +49,23 @@ Once the project starts up, your browser should open and show a window containin
 - If you see a dark page with a rotating React logo, you forgot the minimal template flag in the installation command above. Please delete the entire contents of the directory and ensure you use the command `npx create-react-app . --template minimal` and not just `npx create-react-app .`
 - If you have tried all of the above and are getting an error, please reach out to a mentor or Cohort Instruction Lead for assistance. *Do not proceed with the lesson until you get assistance!*
 
-## Commit project and create working branch
+### Commit project and create working branch
 
 - [ ] Commit the installed project
 - [ ] Push changes to GitHub repo
 - [ ] Create and checkout a working branch with the name of `lesson_1_1`
 - [ ] Publish that branch to GitHub and start coding!
 
-## Create the beginnings of the todo list
+### Create the beginnings of the todo list
 
-### React Components and JSX
+#### React Components and JSX
 
 - [ ] Open the `src/App.js` file
 - [ ] Remove the existing JSX from the component
 - [ ] Create a level-one heading that says "Todo List"
 - [ ] Create an unordered list (`<ul>`)
 
-### Lists in React
+#### Lists in React
 
 - [ ] Above the `App()` function, create an empty Array and store it in a variable named `todoList`
 - [ ] Inside the Array, create at least 3 Objects with the following properties:
