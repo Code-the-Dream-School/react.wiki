@@ -17,13 +17,9 @@ This first lesson is an introduction to React. We are going to be setting up our
 ### Project Setup
 
 [ ] Create am empty repository in GitHub called "react-todo". It does not matter if include a readme, gitignore, or a license at this time. The create-react-app script will make a gitignore if it is missing.
-
 [ ] Select a working directory on your computer for your project and open that folder with your terminal. Use the command `pwd` to confirm that you are in the correct location **BEFORE** you install your project.
-
 [ ] Clone the empty repo into that location. (See general instructions in this wiki)
-
 [ ] Navigate your terminal into the new project directory.
-
 [ ] Create the todo application using the command:
 
 `npx create-react-app . --template minimal`
@@ -60,10 +56,10 @@ Once the project starts up, your browser should open and show a window containin
 
 #### React Components and JSX
 
-- [ ] Open the `src/App.js` file
-- [ ] Remove the existing JSX from the component
-- [ ] Create a level-one heading that says "Todo List"
-- [ ] Create an unordered list (`<ul>`)
+[ ] Open the `src/App.js` file
+[ ] Remove the existing JSX from the component
+[ ] Create a level-one heading that says "Todo List"
+[ ] Create an unordered list (`<ul>`)
 
 #### Lists in React
 
