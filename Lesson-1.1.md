@@ -16,15 +16,15 @@ This first lesson is an introduction to React. We are going to be setting up our
 
 ### Project Setup
 
-- [ ] Create am empty repository in GitHub called "react-todo". It does not matter if include a readme, gitignore, or a license at this time. The create-react-app script will make a gitignore if it is missing.
+[ ] Create am empty repository in GitHub called "react-todo". It does not matter if include a readme, gitignore, or a license at this time. The create-react-app script will make a gitignore if it is missing.
 
-- [ ] Select a working directory on your computer for your project and open that folder with your terminal. Use the command `pwd` to confirm that you are in the correct location **BEFORE** you install your project.
+[ ] Select a working directory on your computer for your project and open that folder with your terminal. Use the command `pwd` to confirm that you are in the correct location **BEFORE** you install your project.
 
-- [ ] Clone the empty repo into that location. (See general instructions in this wiki)
+[ ] Clone the empty repo into that location. (See general instructions in this wiki)
 
-- [ ] Navigate your terminal into the new project directory.
+[ ] Navigate your terminal into the new project directory.
 
-- [ ] Create the todo application using the command:
+[ ] Create the todo application using the command:
 
 `npx create-react-app . --template minimal`
 
@@ -32,7 +32,7 @@ This first lesson is an introduction to React. We are going to be setting up our
 
 *The **`.`** specifies that the app should be created in the same directory and the `--template` specifies what project template to use*
 
-- [ ] Start the project locally using the command:
+[ ] Start the project locally using the command:
 
 `npm run start`
 
@@ -51,10 +51,10 @@ Once the project starts up, your browser should open and show a window containin
 
 ### Commit project and create working branch
 
-- [ ] Commit the installed project
-- [ ] Push changes to GitHub repo
-- [ ] Create and checkout a working branch with the name of `lesson_1_1`
-- [ ] Publish that branch to GitHub and start coding!
+[ ] Commit the installed project
+[ ] Push changes to GitHub repo
+[ ] Create and checkout a working branch with the name of `lesson_1_1`
+[ ] Publish that branch to GitHub and start coding!
 
 ### Create the beginnings of the todo list
 
@@ -67,13 +67,13 @@ Once the project starts up, your browser should open and show a window containin
 
 #### Lists in React
 
-- [ ] Above the `App()` function, create an empty Array and store it in a variable named `todoList`
-- [ ] Inside the Array, create at least 3 Objects with the following properties:
+[ ] Above the `App()` function, create an empty Array and store it in a variable named `todoList`
+[ ] Inside the Array, create at least 3 Objects with the following properties:
   - `id`: unique identifier (ex. `1`, `2`, `3`)
   - `title`: summary of the todo item (ex. `"Complete assignment"`)
-- [ ] Inside your unordered list, insert a JavaScript expression
+[ ] Inside your unordered list, insert a JavaScript expression
   - hint: `{}`
-- [ ] Inside the JavaScript expression, map over your `todoList` array
-- [ ] For each Object in the Array, return a list item (`<li>`) with the following:
+[ ] Inside the JavaScript expression, map over your `todoList` array
+[ ] For each Object in the Array, return a list item (`<li>`) with the following:
   - `key` attribute with value of `id` property
   - inner text content with value of `title` property
