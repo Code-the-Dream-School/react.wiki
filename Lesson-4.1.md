@@ -23,7 +23,7 @@ When we create a rendered component:
 3. Updates the changed element in the actual DOM if a change has occurred.
 4. This process is called **diffing**.
 
-![React Components Diagram](https://github.com/Code-the-Dream-School/common-instructions/blob/main/reactComponentsDiagram.png)
+![React Components Diagram](https://raw.githubusercontent.com/Code-the-Dream-School/common-instructions/main/reactComponentsDiagram.png)
 
 This sounds great, and is great because it speeds up the UI render time. However, this concept can also slow down a very large, complex app because of how intrinsically React re-renders components.
 
