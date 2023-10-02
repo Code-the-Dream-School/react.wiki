@@ -105,7 +105,7 @@ Many companies use TypeScript with their React applications so it would be a gre
 * **_Performance testing:_** Testing how the software performs under different workloads. Load testing, for example, is used to evaluate performance under real-life load conditions.
 * **_Usability testing:_** Validating how well a customer can use a system or web application to complete a task.
 
-![Testing Pyramid](https://github.com/Code-the-Dream-School/common-instructions/blob/main/testingPyramid.png)
+![Testing Pyramid](https://raw.githubusercontent.com/Code-the-Dream-School/common-instructions/main/testingPyramid.png)
 
 _Writing tests is like buying stocks. You may pay a big price up-front, but you will continue to reap the dividends for a long time. As in finance, the kind of investment you will make—and whether you will make it—depends on when you need the money back._
 
@@ -113,7 +113,7 @@ As your projects grow in size and scope, you will end up returning to make small
 
 Automated testing can help with this. With automated tests, you will write more code to run your original code, ensuring that the original code works as intended. Writing tests can help you develop new functions and can future-proof your existing functions so that they don't break.
 
-![Comparison of Testing Types](https://github.com/Code-the-Dream-School/common-instructions/blob/main/testingComparisonChart.png)
+![Comparison of Testing Types](https://raw.githubusercontent.com/Code-the-Dream-School/common-instructions/main/testingComparisonChart.png)
 
 #### Test -driven Development (TDD)
 
