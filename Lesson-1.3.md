@@ -25,7 +25,7 @@ The reason for this is that React only re-renders components in response to stat
 
 React uses hooks for functional components giving them additional functionality. The hook that allows you to persist data is useState. 
 
-`import {useState} from ‘react’`
+`import { useState } from ‘react’`
 
 The useState hook accepts an initial value and returns an array containing a stateful variable and a function (setter function)  for updating the stateful variable. The setter function needs to be used to update state because it will trigger a re-render the component tree the state variable is defined within.
 
@@ -37,28 +37,27 @@ const [todos, setTodos] = useState({name: “do homework”}];
 ### Now put this into action...
 ### Move List Item into New "Todo List Item" Component
 
-- [ ] Inside `/src` directory, create a new file called `TodoListItem.js`
+- [ ] Inside `/src` directory, create a new file called `TodoListItem.jsx`
 - [ ] Open `/src/TodoListItem.js`
 - [ ] Create a new functional React component (see below)
-    - [ ] Import `React` from "react" npm package
     - [ ] Declare a function named `TodoListItem`
     - [ ] Export `TodoListItem` function as default module
 - [ ] Add a multi-line return statement to your `TodoListItem` function (this is where we will insert JSX)
     - hint: use parenthesis for multi-line return
-- [ ] Move list item JSX from `TodoList.js` to `TodoListItem.js` (see below)
-    - [ ] Open `/src/TodoList.js`
+- [ ] Move list item JSX from `TodoList.jsx` to `TodoListItem.jsx` (see below)
+    - [ ] Open `/src/TodoList.jsx`
     - [ ] Cut (copy and remove) the list item element (`<li>`)
-    - [ ] Open `/src/TodoListItem.js`
+    - [ ] Open `/src/TodoListItem.jsx`
     - [ ] Inside the multi-line return, paste the list item element (`<li>`)
     - [ ] Remove the `key` attribute
-- [ ] Refactor `TodoList.js` to use new `TodoListItem` component (see below)
-    - [ ] Open `/src/TodoList.js`
-    - [ ] Below `React`, import `TodoListItem`
+- [ ] Refactor `TodoList.jsx` to use new `TodoListItem` component (see below)
+    - [ ] Open `/src/TodoList.jsx`
+    - [ ] Import `TodoListItem`
     - [ ] Inside the `map()` method, use the `TodoListItem` component
         - [ ] Pass `key` as a prop equal to the `id` of the `todo` object
         - [ ] Pass `todo` as a prop
 - [ ] Update `TodoListItem` component to use props (see below)
-    - [ ] Open `/src/TodoListItem.js`
+    - [ ] Open `/src/TodoListItem.jsx`
     - [ ] Add `props` as a parameter in the `TodoListItem` function
     - [ ] Update the `todo` object reference to come from `props`
 - [ ] Run your application and view in browser
@@ -66,7 +65,7 @@ const [todos, setTodos] = useState({name: “do homework”}];
 
 ### Handle "Add Todo Form" Submit
 
-- [ ] Open `/src/AddTodoForm.js`
+- [ ] Open `/src/AddTodoForm.jsx`
 - [ ] Add a `name` attribute to the text input with value `title`
 - [ ] Inside the `AddTodoForm` functional component, above the `return` statement, create a new function called `handleAddTodo` that takes `event` as a parameter
     - [ ] First, inside this function, prevent the default behavior of the form submit
@@ -82,12 +81,12 @@ const [todos, setTodos] = useState({name: “do homework”}];
 
 ### Store "New Todo" in React State
 
-- [ ] Open `/src/App.js`
+- [ ] Open `/src/App.jsx`
 - [ ] Inside the `App` functional component, above the `return` statement, create a new state variable named `newTodo` with update function named `setNewTodo`
     - hint: `useState` hook
 - [ ] Below the `<AddTodoForm />` component, add a paragraph element that displays the value of `newTodo` variable
 - [ ] Pass `setNewTodo` as a callback handler prop named `onAddTodo` to the `AddTodoForm` component
-- [ ] Open `/src/AddTodoForm.js`
+- [ ] Open `/src/AddTodoForm.jsx`
 - [ ] Add `props` as a parameter in the `AddTodoForm` function
 - [ ] Inside the `handleAddTodo` function, invoke the `onAddTodo` callback prop and pass `todoTitle` as an argument
 - [ ] View your application in browser
