@@ -204,7 +204,7 @@ getSomething().catch(error => {
 
 ### Remove Custom Hook
 
-- [ ] Open `src/App.js`
+- [ ] Open `src/App.jsx`
 - [ ] Delete the `useSemiPersistentState` function call from `App`
 - [ ] Copy the `useState` and `useEffect` hooks from `useSemiPersistentState` function back into `App`
 - [ ] Delete the `useSemiPersistentState` function
