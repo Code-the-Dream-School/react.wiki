@@ -67,9 +67,9 @@ Note that PropTypes only provides warnings during development. If an unexpected 
 
 Using TypeScript with React allows you to add typings to your props that will be verified at compile time. TypeScript compiles back to JavaScript because that’s what the browser understands.
 
-Before using TypeScript in your React application, you may need to provide the necessary dependencies and configurations. For example, if you’re using Create React App, you can follow the documentation to add TypeScript support in your existing application:
+Before using TypeScript in your React application, you may need to provide the necessary dependencies and configurations. For example, if you’re using Vite, you can follow the documentation to add TypeScript support in your existing application:
 
-[https://create-react-app.dev/docs/adding-typescript/](https://create-react-app.dev/docs/adding-typescript/)
+[https://www.robinwieruch.de/vite-typescript/](https://www.robinwieruch.de/vite-typescript/)
 
 Here’s the TypeScript interpretation of the PropTypes definition above:
 
