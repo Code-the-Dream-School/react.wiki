@@ -68,25 +68,25 @@ Navigation controls what goes into children, from Button’s perspective it just
 
 ### Create Reusable Input with Label Component
 
-- [ ] Inside `/src` directory, create a new file called `InputWithLabel.js`
-- [ ] Open `/src/InputWithLabel.js`
+- [ ] Inside `/src` directory, create a new file called `InputWithLabel.jsx`
+- [ ] Open `/src/InputWithLabel.jsx`
 - [ ] Declare and export a new functional React component named `InputWithLabel`
-- [ ] Move label and input JSX from `AddTodoForm.js` to `InputWithLabel.js` (see below)
-  - [ ] Open `/src/AddTodoForm.js`
+- [ ] Move label and input JSX from `AddTodoForm.jsx` to `InputWithLabel.jsx` (see below)
+  - [ ] Open `/src/AddTodoForm.jsx`
   - [ ] Cut (copy and remove) the label and input elements
-  - [ ] Open `/src/InputWithLabel.js`
+  - [ ] Open `/src/InputWithLabel.jsx`
   - [ ] Inside the multi-line return, paste the elements you copied (hint: use a Fragment)
   - [ ] Add `props` as a parameter in the `InputWithLabel` function
   - [ ] Update `todoTitle` and `handleTitleChange` references to come from `props`
-- [ ] Refactor `AddTodoForm.js` to use new `InputWithLabel` component and pass the necessary props
+- [ ] Refactor `AddTodoForm.jsx` to use new `InputWithLabel` component and pass the necessary props
 - [ ] Run your application and view in browser
   - [ ] Verify that your "Add Todo Form" still appears correctly
 
 Great, now we have a reusable component! But what if we wanted to reuse this "Input with Label" in a different form? The "Label" is hard-coded as "Title" which isn't very reusable. Let's fix that:
 
-- [ ] Open `/src/InputWithLabel.js`
+- [ ] Open `/src/InputWithLabel.jsx`
 - [ ] Replace the text inside the label element with a new `props` variable named `label`
-- [ ] Open `/src/AddTodoForm.js`
+- [ ] Open `/src/AddTodoForm.jsx`
 - [ ] Pass a `label` prop to the `InputWithLabel` component with value `"Title"`
 - [ ] View your application in browser
   - [ ] Verify that your "Add Todo Form" still appears correctly
@@ -95,9 +95,9 @@ Great, now we have a reusable component! But what if we wanted to reuse this "In
 
 ### Refactor Input with Label to use Component Composition
 
-- [ ] Open `/src/InputWithLabel.js`
+- [ ] Open `/src/InputWithLabel.jsx`
 - [ ] Replace `label` prop with `children` so that any child node(s) are used as the label text
-- [ ] Open `/src/AddTodoForm.js`
+- [ ] Open `/src/AddTodoForm.jsx`
 - [ ] Refactor the `InputWithLabel` component
   - [ ] Remove the `label` prop
   - [ ] Change the component to have an open/close tag instead of being self-closing
@@ -107,7 +107,7 @@ Great, now we have a reusable component! But what if we wanted to reuse this "In
 
 ### Add Auto-Focus to Input
 
-- [ ] Open `/src/InputWithLabel.js`
+- [ ] Open `/src/InputWithLabel.jsx`
 - [ ] Add `autoFocus` prop to input element
 - [ ] View your application in browser
   - [ ] Verify that input element is focused on page load
@@ -116,7 +116,7 @@ Great, now we have a reusable component! But what if we wanted to reuse this "In
 
 Now the input is focused automatically, but what happens when you submit the "Add Todo" form? Focus is lost! Let's update our code so the input element is focused on every render:
 
-- [ ] Open `/src/InputWithLabel.js`
+- [ ] Open `/src/InputWithLabel.jsx`
 - [ ] Use the `useRef` React hook to create an imperative ref named `inputRef`
 - [ ] Define a `useEffect` React hook without dependency list
 - [ ] Inside the side-effect handler function, call the `focus()` method on the current `inputRef`
@@ -129,17 +129,17 @@ Now the input is focused automatically, but what happens when you submit the "Ad
 
 ### Add "Remove" Button to List Items
 
-- [ ] Open `/src/TodoListItem.js`
+- [ ] Open `/src/TodoListItem.jsx`
 - [ ] Add a button element, type "button", inside the list item with text "Remove"
-- [ ] Open `/src/App.js`
+- [ ] Open `/src/App.jsx`
 - [ ] Define a new handler function named `removeTodo` with parameter `id`
   - [ ] Inside this function, remove the item with the given `id` from `todoList`
     - hint: `filter` or `splice` methods
   - [ ] Call the `setTodoList` state setter and pass the new or modified Array
 - [ ] Pass `removeTodo` as a callback handler prop named `onRemoveTodo` to the `TodoList` component
-- [ ] Open `/src/TodoList.js`
+- [ ] Open `/src/TodoList.jsx`
 - [ ] Pass `onRemoveTodo` prop as a callback handler prop named `onRemoveTodo` to the `TodoListItem` component
-- [ ] Open `/src/TodoListItem.js`
+- [ ] Open `/src/TodoListItem.jsx`
 - [ ] Add an `onClick` prop to the button element and pass a function that calls `onRemoveTodo` from props with the current item id as an argument
 - [ ] View your application in browser
   - [ ] Click the "Remove" button next to any list item
