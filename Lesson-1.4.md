@@ -31,10 +31,10 @@ Lifting state up gives you the benefit of having fewer components that can cause
 ### Now put this into action...
 ### Move Todo List into State
 
-- [ ] Open `/src/App.js`
+- [ ] Open `/src/App.jsx`
 - [ ] Create new state variable named `todoList` with setter `setTodoList` and default value of an empty Array
 - [ ] Pass `todoList` state as a prop named `todoList` to the `TodoList` component
-- [ ] Open `/src/TodoList.js`
+- [ ] Open `/src/TodoList.jsx`
 - [ ] Add `props` as a parameter to the `TodoList` functional component
 - [ ] Change `todoList` to reference props instead of the hard-coded variable
 - [ ] Delete the hard-coded `todoList` variable
@@ -43,7 +43,7 @@ Lifting state up gives you the benefit of having fewer components that can cause
 
 ### Control "Add Todo" Input
 
-- [ ] Open `/src/AddTodoForm.js`
+- [ ] Open `/src/AddTodoForm.jsx`
 - [ ] Create new state variable named `todoTitle` with setter `setTodoTitle`
 - [ ] Modify the `<input>` element to be a controlled input
     - [ ] Add `value` prop equal to `todoTitle` from component props
@@ -57,12 +57,12 @@ Lifting state up gives you the benefit of having fewer components that can cause
 
 ### Add New Todo to List
 
-- [ ] Open `/src/App.js`
+- [ ] Open `/src/App.jsx`
 - [ ] Remove the `newTodo` state variable and the corresponding JSX that displays it
 - [ ] Declare a new function named `addTodo` that takes `newTodo` as a parameter
     - [ ] Call the `setTodoList` state setter and use the spread operator to pass the existing Objects in the `todoList` Array along with the `newTodo` Object
 - [ ] Change the value of the `onAddTodo` prop for `AddTodoForm` to `addTodo`
-- [ ] Open `/src/AddTodoForm.js`
+- [ ] Open `/src/AddTodoForm.jsx`
 - [ ] Inside `handleAddTodo`, update the `onAddTodo` callback prop to pass an Object instead of a String; Object should have the following properties:
     - [ ] `title`: equal to `todoTitle`
     - [ ] `id`: unique identifier (hint: use `Date.now()` to generate a unique number)
@@ -74,6 +74,6 @@ Lifting state up gives you the benefit of having fewer components that can cause
 
 ### Destructure Props
 
-- [ ] Open `/src/TodoList.js` and update `props` to use destructuring
-- [ ] Open `/src/TodoListItem.js` and update `props` to use destructuring
-- [ ] Open `/src/AddTodoForm.js` and update `props` to use destructuring
+- [ ] Open `/src/TodoList.jsx` and update `props` to use destructuring
+- [ ] Open `/src/TodoListItem.jsx` and update `props` to use destructuring
+- [ ] Open `/src/AddTodoForm.jsx` and update `props` to use destructuring
