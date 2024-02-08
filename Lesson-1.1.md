@@ -60,29 +60,29 @@ press h + enter to show help
 
 ### Commit project and create working branch
 
-[ ] Commit the installed project
-[ ] Push changes to GitHub repo
-[ ] Create and checkout a working branch with the name of `lesson_1_1`
-[ ] Publish that branch to GitHub and start coding!
+- [ ] Commit the installed project
+- [ ] Push changes to GitHub repo
+- [ ] Create and checkout a working branch with the name of `lesson_1_1`
+- [ ] Publish that branch to GitHub and start coding!
 
 ### Create the beginnings of the todo list
 
 #### React Components and JSX
 
-[ ] Open the `src/App.jsx` file
-[ ] Remove the existing JSX from the component
-[ ] Create a level-one heading that says "Todo List"
-[ ] Create an unordered list (`<ul>`)
+- [ ] Open the `src/App.jsx` file
+- [ ] Remove the existing JSX from the component
+- [ ] Create a level-one heading that says "Todo List"
+- [ ] Create an unordered list (`<ul>`)
 
 #### Lists in React
 
-[ ] Above the `App()` function, create an empty Array and store it in a variable named `todoList`
-[ ] Inside the Array, create at least 3 Objects with the following properties:
+- [ ] Above the `App()` function, create an empty Array and store it in a variable named `todoList`
+- [ ] Inside the Array, create at least 3 Objects with the following properties:
   - `id`: unique identifier (ex. `1`, `2`, `3`)
   - `title`: summary of the todo item (ex. `"Complete assignment"`)
-[ ] Inside your unordered list, insert a JavaScript expression
+- [ ] Inside your unordered list, insert a JavaScript expression
   - hint: `{}`
-[ ] Inside the JavaScript expression, map over your `todoList` array
-[ ] For each Object in the Array, return a list item (`<li>`) with the following:
+- [ ] Inside the JavaScript expression, map over your `todoList` array
+- [ ] For each Object in the Array, return a list item (`<li>`) with the following:
   - `key` attribute with value of `id` property
   - inner text content with value of `title` property
