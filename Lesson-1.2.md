@@ -88,7 +88,7 @@ The HTML elements you define in your JSX of a component are actually built-in Re
     - [ ] Next, create a text `<input>` element with `id` "todoTitle"
     - [ ] Add `htmlFor` attribute to `<label>` element with same value as `id` above
     - [ ] Next, create a submit `<button>` element with text "Add"
-- [ ] Use `AddTodoForm` component in `App.js` (see below)
+- [ ] Use `AddTodoForm` component in `App.jsx` (see below)
     - [ ] Open `/src/App.jsx`
     - [ ] Import `AddTodoForm`
     - [ ] Below the level-one heading, use the `AddTodoForm` component
