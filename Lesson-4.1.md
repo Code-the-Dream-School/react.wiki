@@ -163,14 +163,14 @@ The DOM Testing Library is normally not used as a standalone testing library but
 * [ ] Inside the `src/` directory, create a new folder named `components/`
 
 * [ ]  Move the following files into the `components/` directory
-  * [ ]  `AddTodoForm.js`
-  * [ ]  `InputWithLabel.js`
-  * [ ]  `TodoContainer.js` (stretch goal - you may not have this in your files)
-  * [ ]  `TodoList.js`
-  * [ ]  `TodoListItem.js`
+  * [ ]  `AddTodoForm.jsx`
+  * [ ]  `InputWithLabel.jsx`
+  * [ ]  `TodoContainer.jsx` (stretch goal - you may not have this in your files)
+  * [ ]  `TodoList.jsx`
+  * [ ]  `TodoListItem.jsx`
   * [ ]  Any CSS modules associated with the components above
-* [ ]  Open `src/App.js`
-* [ ]  Update the import path for `TodoContainer.js` (stretch goal)
+* [ ]  Open `src/App.jsx`
+* [ ]  Update the import path for `TodoContainer.jsx` (stretch goal)
 
 ### Install Prop Types Library
 >
@@ -182,7 +182,7 @@ The DOM Testing Library is normally not used as a standalone testing library but
 
 Documentation: <https://reactjs.org/docs/typechecking-with-proptypes.html>
 
-* [ ]  Open `AddTodoForm.js`
+* [ ]  Open `AddTodoForm.jsx`
 * [ ]  Import `PropTypes` from the "prop-types" package
 * [ ]  Below the `AddTodoForm` function, define the `propTypes` property of that function as a new object
   * [ ]  Inside the object, define a property with key `onAddTodo` (prop name) and value `PropTypes.func` (function data type)
@@ -190,10 +190,10 @@ Documentation: <https://reactjs.org/docs/typechecking-with-proptypes.html>
   * [ ]  Verify that your Todo List still appears correctly with no console errors
 Repeat the steps above for each of the following components, be sure to use the appropriate key/value pairs depending on the `props` for each:
 
-* [ ]  `InputWithLabel.js`
-* [ ]  `TodoContainer.js` (stretch goal)
-* [ ]  `TodoList.js`
-* [ ]  `TodoListItem.js`
+* [ ]  `InputWithLabel.jsx`
+* [ ]  `TodoContainer.jsx` (stretch goal)
+* [ ]  `TodoList.jsx`
+* [ ]  `TodoListItem.jsx`
 
 ### (Optional) Unit Testing with Jest
 
