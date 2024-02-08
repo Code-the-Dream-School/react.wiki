@@ -26,7 +26,7 @@ How do we fix this so that our list items appear in a more logical order? There 
 
 ## Instructions
 ### Sort by Airtable view order
-- [ ] Open `TodoContainer.js`
+- [ ] Open `TodoContainer.jsx`
 - [ ] Locate the fetch request for retrieving list items from Airtable API
 - [ ] At the end of the URL, append a query parameter with name `view` and value `Grid%20view` (or the name of your view in Airtable if you changed it)
      - hint: URL query begins with a question mark (`?`) and is following by name/value pairs separated by an ampersand (`name=value&name=value`)
@@ -35,7 +35,7 @@ How do we fix this so that our list items appear in a more logical order? There 
      - [ ] In Airtable, open the corresponding table and drag/drop the last record above the first
      - [ ] Refresh your application and verify that the same list item now appears at the top
 ### Sort by Airtable field
-- [ ] Open `TodoContainer.js`
+- [ ] Open `TodoContainer.jsx`
 - [ ] Locate the same fetch URL from the previous section
 - [ ] At the end of the URL, append the following query parameters (don't forget the `&` delimeter):
      - [ ] `sort[0][field]` with value `Title`
@@ -43,7 +43,7 @@ How do we fix this so that our list items appear in a more logical order? There 
 - [ ] View your application in browser
      - [ ] Verify that your list items now appear in alphabetical order by "Title"
 ### Sort with JavaScript
-- [ ] Open `TodoContainer.js`
+- [ ] Open `TodoContainer.jsx`
 - [ ] Locate the same fetch request from the previous section
 - [ ] Inside the final `then` method, start a new line above the existing code
 - [ ] Call the `sort` method on `data.records` and pass it a custom callback function:
