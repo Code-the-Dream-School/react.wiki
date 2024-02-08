@@ -178,7 +178,7 @@ In this lesson, we would like for you to use CSS modules. Let's walk through an 
 - [ ] Open `src/`
 - [ ] Create a CSS module file called `TodoListItem.module.css`
 - [ ] Add a ruleset for class `ListItem` that changes the text color
-- [ ] Open `src/TodoListItem.js`
+- [ ] Open `src/TodoListItem.jsx`
 - [ ] Import the default module (as `style`) from `TodoListItem.module.css`
 - [ ] Add a `className` to the `<li>` element and set the value as the class from CSS module (`{style.ListItem}`)
      - note: the `style` object represents all the class names in your CSS module file, so you access them like normal object properties (dot or bracket notation)
