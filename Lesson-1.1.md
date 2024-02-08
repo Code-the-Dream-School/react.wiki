@@ -49,8 +49,11 @@ press h + enter to show help
 - [ ] Copy the link after `Local:`, paste it in your browser, and hit enter. Your browser window should load a page containing the text:
 
 > Vite + React
+
 > count is 0
-> Edit src/App.jsx and save to test HMR
+
+> Edit src/App.jsx and save to test
+
 > Click on the Vite and React logos to learn more
 
 
