@@ -38,7 +38,7 @@ const [todos, setTodos] = useState({name: “do homework”}];
 ### Move List Item into New "Todo List Item" Component
 
 - [ ] Inside `/src` directory, create a new file called `TodoListItem.jsx`
-- [ ] Open `/src/TodoListItem.js`
+- [ ] Open `/src/TodoListItem.jsx`
 - [ ] Create a new functional React component (see below)
     - [ ] Declare a function named `TodoListItem`
     - [ ] Export `TodoListItem` function as default module
