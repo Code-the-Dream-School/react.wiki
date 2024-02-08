@@ -16,34 +16,47 @@ This first lesson is an introduction to React. We are going to be setting up our
 
 ### Project Setup
 
-- [ ] Create an empty repository in GitHub called "react-todo". It does not matter if include a readme, gitignore, or a license at this time. The create-react-app script will make a gitignore if it is missing.
+- [ ] Create an empty repository in GitHub called "react-todo". It does not matter if include a readme, gitignore, or a license at this time. The vite script will make a gitignore if it is missing.
 - [ ] Select a working directory on your computer for your project and open that folder with your terminal. Use the command `pwd` to confirm that you are in the correct location **BEFORE** you install your project.
 - [ ] Clone the empty repo into that location. (See general instructions in this wiki)
 - [ ] Navigate your terminal into the new project directory.
 - [ ] Create the todo application using the command:
 
-`npx create-react-app . --template minimal`
+`npm create vite@latest . -- --template react`
 
-*This runs the create-react-app script which scaffolds a basic Create-React-App (CRA is how it is commonly referred to) and installs all software dependencies.*
+*This runs the vite react script which scaffolds a basic React app.*
 
 *The **`.`** specifies that the app should be created in the same directory and the `--template` specifies what project template to use*
 
+- [ ] Install all dependencies using the command:
+
+`npm install`
+
 - [ ] Start the project locally using the command:
 
-`npm run start`
+`npm run dev`
 
-*This command starts the application and can take several moments...*
+Once the project starts up, you should see something like this in your terminal:
 
-Once the project starts up, your browser should open and show a window containing the text:
+```
+VITE v5.0.12  ready in 1233 ms
 
->Edit `src/App.js` and save to reload.
->[Learn React](https://reactjs.org/)
+Local:   http://localhost:5173/
+Network: use --host to expose
+press h + enter to show help
+```
+
+- [ ] Copy the link after `Local:`, paste it in your browser, and hit enter. Your browser window should load a page containing the text:
+
+> Vite + React
+> count is 0
+> Edit src/App.jsx and save to test HMR
+> Click on the Vite and React logos to learn more
+
 
 #### ⚠️ Some details to note ⚠️
 
-- If a browser window does not open automatically, open a browser window with <http://localhost:3000/>
-- If you see a dark page with a rotating React logo, you forgot the minimal template flag in the installation command above. Please delete the entire contents of the directory and ensure you use the command `npx create-react-app . --template minimal` and not just `npx create-react-app .`
-- If you have tried all of the above and are getting an error, please reach out to a mentor or Cohort Instruction Lead for assistance. *Do not proceed with the lesson until you get assistance!*
+- Vite requires [Node.js](https://nodejs.org/en/) version 18+, 20+.
 
 ### Commit project and create working branch
 
@@ -56,7 +69,7 @@ Once the project starts up, your browser should open and show a window containin
 
 #### React Components and JSX
 
-[ ] Open the `src/App.js` file
+[ ] Open the `src/App.jsx` file
 [ ] Remove the existing JSX from the component
 [ ] Create a level-one heading that says "Todo List"
 [ ] Create an unordered list (`<ul>`)
