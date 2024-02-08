@@ -26,7 +26,7 @@ The React Router [documentation site](https://reactrouter.com/en/main/start/tuto
 Read documentation: https://reactrouter.com/web/guides/quick-start
 
 ### Setup Router
-- [ ] Open `src/App.js`
+- [ ] Open `src/App.jsx`
 - [ ] Import `BrowserRouter`, `Routes`, and `Route` from `react-router-dom`
 - [ ] Wrap existing JSX within new `BrowserRouter` component
 - [ ] Inside `BrowserRouter`, wrap existing JSX within new `Routes` component
@@ -37,7 +37,7 @@ Read documentation: https://reactrouter.com/web/guides/quick-start
 - [ ] Run your application and view in browser
      - [ ] Verify that your Todo List still appears correctly
 ### Add New Route
-- [ ] Open `src/App.js`
+- [ ] Open `src/App.jsx`
 - [ ] Below the `Route` component, create a new `Route` with path `"/new"`
 - [ ] Inside the `Route` component, create a level-one heading with text "New Todo List"
 - [ ] Run your application and view in browser
