@@ -180,7 +180,7 @@ The DOM Testing Library is normally not used as a standalone testing library but
 
 ### Assign Component Prop Types
 
-Documentation: <https://reactjs.org/docs/typechecking-with-proptypes.html>
+Documentation: <https://github.com/facebook/prop-types?tab=readme-ov-file#usage>
 
 * [ ]  Open `AddTodoForm.jsx`
 * [ ]  Import `PropTypes` from the "prop-types" package
