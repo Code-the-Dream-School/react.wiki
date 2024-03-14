@@ -31,7 +31,7 @@ The useState hook accepts an initial value and returns an array containing a sta
 
 ```
 // [state variable, setter function] = initial value
-const [todos, setTodos] = useState({name: “do homework”}];
+const [todos, setTodos] = useState([{name: “do homework”}]);
 ```
 
 ### Now put this into action...
