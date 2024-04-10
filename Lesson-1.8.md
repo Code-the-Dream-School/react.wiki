@@ -182,7 +182,7 @@ const postTodo = async (todo) => {
 
 ### Connect to Airtable API
 
-1. Back in Airtable, click "Web API Documentation" link on the left side menu then click on the table you made.
+1. Back in Airtable, click "Web API Documentation" located in the "Help" section of the page on the right, then click on the table you made.
 3. Copy the "Base ID".
 4. Open `.env.local`.
 5. Create a new variable named `VITE_AIRTABLE_BASE_ID`.
@@ -205,7 +205,7 @@ VITE_TABLE_NAME=Default
   - [ ] Inside the `fetchData` function, declare an empty object variable named `options`
     - [ ] add a `method` key with the value 'GET'
     - [ ] add a `headers` key with an object `{Authorization:`Bearer ${import.meta.env.VITE_AIRTABLE_API_TOKEN}}`
-  - [ ] create a new variable `url` and set it to <pre>\`<https://api.airtable.com/v0/${import.meta.env.VITE_AIRTABLE_BASE_ID}/${import.meta.env.VITE_TABLE_NAME}\>`</pre>
+  - [ ] create a new variable `url` and set it to `https://api.airtable.com/v0/${import.meta.env.VITE_AIRTABLE_BASE_ID}/${import.meta.env.VITE_TABLE_NAME}`
   - [ ] set up a try/catch statement after `options`
   - [ ] in the `try` block:
     - [ ] add a const `response` that awaits `fetch`. Pass in `url` and `options` as arguments for the fetch.
