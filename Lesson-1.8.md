@@ -173,9 +173,9 @@ const postTodo = async (todo) => {
 
 > "dotenv" files use the syntax `VARIABLE=value` to add key-value pairs of data available to an application at runtime. In the case of React applications scaffolded with Vite variable keys prefixed with "Vite" are available for developers to reference inside of their application. See [Env Variables and Modes](https://vitejs.dev/guide/env-and-mode) in the Vite documentation for more details.
 
-### Generate Airtable API Token
+### Generate Airtable API Token 
 
-1. Navigate to [https://airtable.com/account](https://airtable.com/account) and create a new token. If you have any tokens already assigned to the base, we recommend deleting your old ones first. Make sure your scope includes "data.records:read" and "data.records:write" and your access is to your table that you made according to assignment 1.8 instructions above. Once you save, it will give you a token for you copy. **NOTE: It will only show once unless you regenerate a key which will give you a different one.**
+1. Navigate to [https://airtable.com/account](https://airtable.com/account) and create a new token. If you have any tokens already assigned to the base, we recommend deleting your old ones first. Make sure your scope includes "data.records:read" and "data.records:write" and your access is to your table that you made according to assignment 1.8 instructions above. Once you save, it will give you a token for you copy. **NOTE: It will only show once unless you regenerate a key which will give you a different one.** ( To see visuals on this step, visit [https://github.com/Code-the-Dream-School/react/wiki/API-Token-visual-steps](https://github.com/Code-the-Dream-School/react/wiki/API-Token-visual-steps) )
 2. Open `.env.local`.
 3. Create a new variable named `VITE_AIRTABLE_API_TOKEN`.
 4. Paste the token as its value.
