@@ -175,7 +175,11 @@ const postTodo = async (todo) => {
 
 ### Generate Airtable API Token 
 
-1. Navigate to [https://airtable.com/account](https://airtable.com/account) and create a new token. If you have any tokens already assigned to the base, we recommend deleting your old ones first. Make sure your scope includes "data.records:read" and "data.records:write" and your access is to your table that you made according to assignment 1.8 instructions above. Once you save, it will give you a token for you copy. **NOTE: It will only show once unless you regenerate a key which will give you a different one.** ( To see visuals on this step, visit [https://github.com/Code-the-Dream-School/react/wiki/API-Token-visual-steps](https://github.com/Code-the-Dream-School/react/wiki/API-Token-visual-steps) )
+1. Navigate to [https://airtable.com/account](https://airtable.com/account) and create a new token (to see visuals on this step, visit [https://github.com/Code-the-Dream-School/react/wiki/API-Token-visual-steps](https://github.com/Code-the-Dream-School/react/wiki/API-Token-visual-steps))
+   1. If you have any tokens already assigned to the base, we recommend deleting your old ones first. 
+   1. Make sure the `Scopes` option includes "data.records:read" and "data.records:write" 
+   1. Make sure the `Access` is set to your table that you made according to assignment 1.8 instructions above. 
+   1. Once you save, it will give you a token for you copy. **NOTE: It will only show the API token once.  If you lose it you will need to regenerate a new token.**
 2. Open `.env.local`.
 3. Create a new variable named `VITE_AIRTABLE_API_TOKEN`.
 4. Paste the token as its value.
