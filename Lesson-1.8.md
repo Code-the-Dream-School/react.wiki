@@ -45,7 +45,7 @@ useEffect(
 
 The useEffect hook is useful when you want to update the UI when state changes. You can also define a state on first load (i.e. componentDidMount), and also clean the state when the component is unmounting (componentWillUnmount).
 
-```react
+```jsx
 import { useState } from "react"
 
 const Button = () => {
