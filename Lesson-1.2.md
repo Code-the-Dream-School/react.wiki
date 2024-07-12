@@ -25,7 +25,7 @@ When you want to include JavaScript variables or a piece of JavaScript in your J
 
 The job of a React component is to return an element. 
 
-```
+``` jsx
 const DisplayList = () => { // DisplayList component
 
       const greeting = “Good morning”; 
