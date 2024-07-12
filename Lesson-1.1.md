@@ -22,7 +22,9 @@ This first lesson is an introduction to React. We are going to be setting up our
 - [ ] Navigate your terminal into the new project directory.
 - [ ] Create the todo application using the command:
 
-`npm create vite@latest . -- --template react`
+``` console
+npm create vite@latest . -- --template react
+```
 
 *This runs the vite react script which scaffolds a basic React app.*
 
@@ -30,15 +32,19 @@ This first lesson is an introduction to React. We are going to be setting up our
 
 - [ ] Install all dependencies using the command:
 
-`npm install`
+``` console
+npm install
+```
 
 - [ ] Start the project locally using the command:
 
-`npm run dev`
+``` console
+npm run dev
+```
 
 Once the project starts up, you should see something like this in your terminal:
 
-```
+``` console
 VITE v5.0.12  ready in 1233 ms
 
 Local:   http://localhost:5173/
@@ -48,14 +54,12 @@ press h + enter to show help
 
 - [ ] Copy the link after `Local:`, paste it in your browser, and hit enter. Your browser window should load a page containing the text:
 
-> Vite + React
-
-> count is 0
-
-> Edit src/App.jsx and save to test
-
-> Click on the Vite and React logos to learn more
-
+``` html
+Vite + React 
+count is 0
+Edit src/App.jsx and save to test
+Click on the Vite and React logos to learn more
+```
 
 #### ⚠️ Some details to note ⚠️
 
