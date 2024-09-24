@@ -4,4 +4,4 @@
 
 [CTD Student Resources](https://learn.codethedream.org/resources/student-resources/)
 
-[React documentation(beta)](https://beta.reactjs.org/)
+[React documentation](https://react.dev/)
