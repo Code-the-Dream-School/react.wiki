@@ -128,7 +128,7 @@ Once you have it cloned locally make sure to replace any instance of `yarn start
 
 > If you are using npm, just replace `yarn` with `npm` run and execute the same commands:
 
-```
+```bash
 npm install
 npm run dev
 
