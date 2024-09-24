@@ -16,6 +16,8 @@ This first lesson is an introduction to React. We are going to be setting up our
 
 ### Project Setup
 
+**⚠️ Vite requires [Node.js](https://nodejs.org/en/) version 18+, 20+ ⚠️**
+
 - [ ] Create an empty repository in GitHub called "react-todo". It does not matter if include a readme, gitignore, or a license at this time. The vite script will make a gitignore if it is missing.
 - [ ] Select a working directory on your computer for your project and open that folder with your terminal. Use the command `pwd` to confirm that you are in the correct location **BEFORE** you install your project.
 - [ ] Clone the empty repo into that location. (See general instructions in this wiki)
@@ -26,7 +28,7 @@ This first lesson is an introduction to React. We are going to be setting up our
 npm create vite@latest . -- --template react
 ```
 
-*This runs the vite react script which scaffolds a basic React app.*
+*This runs the Vite script which scaffolds a basic React app.*
 
 *The **`.`** specifies that the app should be created in the same directory and the `--template` specifies what project template to use*
 
@@ -54,16 +56,7 @@ press h + enter to show help
 
 - [ ] Copy the link after `Local:`, paste it in your browser, and hit enter. Your browser window should load a page containing the text:
 
-``` html
-Vite + React 
-count is 0
-Edit src/App.jsx and save to test
-Click on the Vite and React logos to learn more
-```
-
-#### ⚠️ Some details to note ⚠️
-
-- Vite requires [Node.js](https://nodejs.org/en/) version 18+, 20+.
+![Vite hello world screenshot](https://github.com/Code-the-Dream-School/react/wiki/assets/vite-hello-world.png)
 
 ### Commit project and create working branch
 
