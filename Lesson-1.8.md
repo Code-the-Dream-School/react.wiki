@@ -7,10 +7,7 @@ This lesson will teach you the following:
 
 ### Overview
 
-With Hooks, it became possible for function components to manipulate state,
-and have access to a few other parts of React that only class components could
-use until then. One of those parts of React is the ability to run code after a component has
-rendered.
+With Hooks, it became possible for function components to manipulate state, and have access to a few other parts of React that only class components could use until then. One of those parts of React is the ability to run code after a component has rendered.
 
 A class component has access to component lifecycle methods such as ComponentDidMount, ComponentDidUpdate, ComponentWillUnmount. These methods only allow class components access to the mounting, updating, and unmounting events of a component.
 
@@ -18,8 +15,7 @@ For example, when the user lands on the page, the component is mounted, then as 
 
 ***But what about functional components?***
 
-The `useEffect` hook gives you the ability to run code after a function component has rendered. By default it runs after render and after each update. This default behavior has particularly nasty consequences when writing a `useEffect` that could trigger a render. For example, your `useEffect` triggers a render, the component renders, and
-`useEffect` runs again - causing an **infinite loop**.
+The `useEffect` hook gives you the ability to run code after a function component has rendered. By default it runs after render and after each update. This default behavior has particularly nasty consequences when writing a `useEffect` that could trigger a render. For example, your `useEffect` triggers a render, the component renders, and `useEffect` runs again - causing an **infinite loop**.
 
 Luckily, we can control when it is triggered by taking advantage of `useEffect`'s second argument, a dependency array. You add all of the state values into this array that you want the `useEffect` to pay attention to. Whenever one of the values in the dependency array changes, the `useEffect` fires again. There are a couple of other details to note about with this array. If no array is provided, the effect will fire off any time anything in that component changes. If an empty array `[]` is provided, the `useEffect` only fires once on each mount.
 
@@ -65,15 +61,17 @@ When a user lands on our page, we want to call the API. In other words, we want 
 
 **Note:** We will use the use-case of connecting and writing to the Airtable API in our examples:
 
-We connect to the API with a unique token to authorize the Fetch API. Responding to server error(s) are handled by the try/catch but if there is a 4xx client error, checking the **response.ok** property tells us if the response was successful or not.
+We connect to the API with a unique token to authorize the Fetch API. Responding to server error(s) are handled by the try/catch but if there is a 4xx client error, checking the `response.ok` property tells us if the response was successful or not.
 
-After fetching the response object, we first need to convert the data stream to JSON with **response.json()**. We must retain the **id** field returned by the Airtable API so it can be used for CRUD operations such as writing, updating and deleting.
+After fetching the response object, we first need to convert the data stream to JSON with `response.json()`. We must retain the `id` field returned by the Airtable API so it can be used for CRUD operations such as writing, updating and deleting.
 
-The data stored in a table is returned in a fields object with each property a field in the table you created earlier. In this example, there is just one property of **name** stored in fields.
+The data stored in a table is returned in a fields object with each property a field in the table you created earlier. In this example, there is just one property of `name` stored in fields.
 
 After retrieving the data it can them be used in local state of whichever component needs to store it to be re-rendered to the UI.
 
-#### Reading (CRUD)
+#### Reading
+
+(C**R**UD)
 
 ```jsx
       const loadTodos = async() => {
@@ -112,7 +110,9 @@ After retrieving the data it can them be used in local state of whichever compon
           }
 ```
 
-#### Creating (CRUD)
+#### Creating
+
+(**C**RUD)
 
 With creating using a POST method, the Airtable API requires new record(s) to be wrapped in an object within a fields property. The data sent to the Airtable API will be sent in the **body** of the response.
 
@@ -154,7 +154,7 @@ const postTodo = async (todo) => {
 
 ## Now put it into action
 
-***Note that this code will not be the same as the examples above.***
+*Note*: this code will not be the same as the examples above.
 
 ### Setup Airtable
 
@@ -173,12 +173,12 @@ const postTodo = async (todo) => {
 
 > "dotenv" files use the syntax `VARIABLE=value` to add key-value pairs of data available to an application at runtime. In the case of React applications scaffolded with Vite variable keys prefixed with "Vite" are available for developers to reference inside of their application. See [Env Variables and Modes](https://vitejs.dev/guide/env-and-mode) in the Vite documentation for more details.
 
-### Generate Airtable API Token 
+### Generate Airtable API Token
 
 1. Navigate to [https://airtable.com/account](https://airtable.com/account) and create a new token (to see visuals on this step, visit [https://github.com/Code-the-Dream-School/react/wiki/API-Token-visual-steps](https://github.com/Code-the-Dream-School/react/wiki/API-Token-visual-steps))
-   1. If you have any tokens already assigned to the base, we recommend deleting your old ones first. 
-   1. Make sure the `Scopes` option includes "data.records:read" and "data.records:write" 
-   1. Make sure the `Access` is set to your table that you made according to assignment 1.8 instructions above. 
+   1. If you have any tokens already assigned to the base, we recommend deleting your old ones first.
+   1. Make sure the `Scopes` option includes "data.records:read" and "data.records:write"
+   1. Make sure the `Access` is set to your table that you made according to assignment 1.8 instructions above.
    1. Once you save, it will give you a token for you copy. **NOTE: It will only show the API token once.  If you lose it you will need to regenerate a new token.**
 2. Open `.env.local`.
 3. Create a new variable named `VITE_AIRTABLE_API_TOKEN`.
@@ -204,7 +204,7 @@ VITE_TABLE_NAME=Default
 ### Fetch Data from Airtable
 
 - [ ] Open `src/App.jsx`
-- [ ] Above the first `useEffect` create a new async function `fetchData` _(refer to examples above)_
+- [ ] Above the first `useEffect` create a new async function `fetchData` *(refer to examples above)*
   - [ ] replace the contents of the useEffect with a call to `fetchData()`
   - [ ] Inside the `fetchData` function, declare an empty object variable named `options`
     - [ ] add a `method` key with the value 'GET'
