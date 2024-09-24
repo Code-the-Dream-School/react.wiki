@@ -1,6 +1,6 @@
 ## Assignment Repo Setup
 
-*Note: Setup is also covered in lesson 1.1*
+*Note*: Setup is also covered in lesson 1.1
 
 1. In GitHub, create your own repository in GitHub with the name `react-todo`
 2. Click the "Code" button and copy the URL for your repository
@@ -11,7 +11,7 @@
 git clone <url>
 ```
 
-*Note: replace `<url>` with the URL you copied in the previous step*
+*Note*: replace `<url>` with the URL you copied in the previous step
 
 5. Navigate to the directory you just cloned in your terminal with the following command:
 
@@ -21,9 +21,7 @@ cd react-todo
 
 ## Before each Lesson
 
-1. On GitHub, merge your pull request on from the previous lesson into `main`.
-
-**[View tutorial on how to merge](https://github.com/Code-the-Dream-School/common-instructions/blob/main/common/how-to-merge.md)**
+1. On GitHub, merge your pull request on from the previous lesson into `main`. [Review this tutorial on how to merge](https://github.com/Code-the-Dream-School/common-instructions/blob/main/common/how-to-merge.md) if needed.
 
 2. In your local development environment, checkout your main branch and pull changes:
 
@@ -38,7 +36,7 @@ git pull
 git checkout -b <branch>
 ```
 
-*Note: Replace `<branch>` with your new branch name (ex. `lesson-1-1`)*
+*Note*: Replace `<branch>` with your new branch name (ex. `lesson-1-1`)
 
 4. Open the project directory in your code editor and begin the lesson.
 
@@ -46,9 +44,8 @@ git checkout -b <branch>
 
 1. Make sure application works in browser before submission.
 2. Perform code cleanup:
-
-- [ ] remove any private comments, commented-out code
-- [ ] ensure formatting (indentation, spaces around brackets, etc.) is consistent
+   - [ ] remove any private comments, commented-out code
+   - [ ] ensure formatting (indentation, spaces around brackets, etc.) is consistent
 
 3. Check the status of your local repository to double-check the changes you made:
 
@@ -70,13 +67,13 @@ git status
 
 6. Create a commit for the changes you made and add a message describing the changes you made:
 
-*Note: Replace `<message>` with your message*
-
 ```bash
 git commit -m "<message>"
 ```
 
-7. Push your commit to the remote repository (visible in GitHub):
+*Note*: Replace `<message>` with your message
+
+1. Push your commit to the remote repository (visible in GitHub):
 
 ```bash
 git push
@@ -84,11 +81,11 @@ git push
 
 8. Check the log to make sure your commit has been published:
 
-```
+```bash
 git log --oneline
 ```
 
-9. Go to the repo in GitHub and create a pull request.
+9. Go to the repo in GitHub and create a pull request. Review these [instructions to create PR](https://github.com/Code-the-Dream-School/common-instructions/blob/main/common/how-to-pull-request-sq2-link.md) if needed.
 
 10. Copy the link of the pull request in the browser's URL bar and keep handy for assignment submission. The structure of the link should resemble:
 
@@ -97,9 +94,7 @@ git log --oneline
 https://github.com/starstudent123/ctd-react-albatross/pull/18
 ```
 
-*Note: PRs increment so the number does not represent the lesson number. The example above is the 18th PR opened on that repo.*
-
-[Visual instructions to create PR](https://github.com/Code-the-Dream-School/common-instructions/blob/main/common/how-to-pull-request-sq2-link.md)
+*Note*: PRs increment so the number does not represent the lesson number. The example above is the 18th PR opened on that repo.
 
 ## Common Mistakes
 
