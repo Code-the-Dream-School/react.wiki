@@ -15,12 +15,12 @@ Each lesson is an individual assignment, but you will work out of the same repos
 | 1 | **Lesson 1.1: Project Setup and React Basics**<br/>[Lesson 1.1 Instructions](https://learn.codethedream.org/react-fundamentals-project-setup-and-react-basics/)<br/>[Coding Assignment](https://github.com/Code-the-Dream-School/react/wiki/Lesson-1.1) |
 | 2 | **Lesson 1.2: React DOM and Components**<br/>[Lesson 1.2 Instructions](https://learn.codethedream.org/react-fundamentals-react-dom-and-components/)<br/>[Coding Assignment](https://github.com/Code-the-Dream-School/react/wiki/Lesson-1.2) |
 | 3 | **Lesson 1.3: Props, State, and Handlers**<br/>[Lesson 1.3 Instructions](https://learn.codethedream.org/react-fundamentals-props-state-and-handlers/)<br/>[Coding Assignment](https://github.com/Code-the-Dream-School/react/wiki/Lesson-1.3) |
-| 4 | **Review / Catch Up Week** <ul><li>[ ] Review or catchup on any work from the beginning of class to now, especially Lesson 1.3</li><li>[ ]  Begin readings for Lesson 1.4 if you wish</li></ul>|
+| 4 | **Review / Catch Up Week** <ul><li>Review or catchup on any work from the beginning of class to now, especially Lesson 1.3</li><li>Begin readings for Lesson 1.4 if you wish</li></ul>|
 | 5 | **Lesson 1.4: Lifting State and Props Handling**<br/>[Lesson 1.4 Instructions](https://learn.codethedream.org/react-fundamentals-lifting-state-and-props-handling/)<br/>[Coding Assignment](https://github.com/Code-the-Dream-School/react/wiki/Lesson-1.4) |
 | 6 | **Lesson 1.5: Hooks and Fragments**<br/>[Lesson 1.5 Instructions](https://learn.codethedream.org/react-fundamentals-hooks-and-fragments/)<br/>[Coding Assignment](https://github.com/Code-the-Dream-School/react/wiki/Lesson-1.5) |
 | 7 | **Lesson 1.6: Reusable Components, Imperative React**<br/>[Lesson 1.6 Instructions](https://learn.codethedream.org/react-fundamentals-reusable-components-imperative-react/)<br/>[Coding Assignment](https://github.com/Code-the-Dream-School/react/wiki/Lesson-1.6) |
 | 8 | **Lesson 1.7: Asynchronous Data, Conditional Rendering, Advanced and Impossible State**<br/>[Lesson 1.7 Instructions](https://learn.codethedream.org/react-fundamentals-asynchronous-data-conditional-rendering-advanced-and-impossible-state/)<br/>[Coding Assignment](https://github.com/Code-the-Dream-School/react/wiki/Lesson-1.7) |
-| 9 | **Review / Catch Up Week** <ul><li>[ ] Review or catchup on any work from the beginning of class to now</li><li>[ ]  Complete lesson 1.7 coding assignment</li><li>[ ] Read "React Fundamentals - Data Fetching" in your text</li></ul> |
+| 9 | **Review / Catch Up Week** <ul><li>Review or catchup on any work from the beginning of class to now</li><li> Complete lesson 1.7 coding assignment</li><li>Read "React Fundamentals - Data Fetching" in your text</li></ul> |
 | 10 | **Lesson 1.8: Data Fetching, Data Refetching, Memoized Handlers**<br/>[Lesson 1.8 Instructions](https://learn.codethedream.org/react-fundamentals-data-fetching-re-fetching-and-memoized-handlers/)<br/>[Coding Assignment](https://github.com/Code-the-Dream-School/react/wiki/Lesson-1.8) |
 | 11 | **Lesson 1.9: Third-Party Libraries, Async/Await, Forms**<br/>[Lesson 1.9 Instructions](https://learn.codethedream.org/react-fundamentals-third-party-libraries-async-await-forms/)<br/>[Coding Assignment](https://github.com/Code-the-Dream-School/react/wiki/Lesson-1.9) |
 
@@ -40,7 +40,7 @@ Each lesson is an individual assignment, but you will work out of the same repos
 
 | Week # | Lesson |
 | --- | --- |
-| 14 | **Review / Catch Up Week** <ul><li>[ ] Review or catchup on any work from the beginning of class to now</li><li>[ ] Work ahead on Lesson 4.1 if you wish</li></ul> |
+| 14 | **Review / Catch Up Week** <ul><li>Review or catchup on any work from the beginning of class to now</li><li>Work ahead on Lesson 4.1 if you wish</li></ul> |
 | 15 | **Lesson 4.1: Performance, TypeScript, Testing, Project Structure**<br/>[Lesson 4.1 Instructions](https://learn.codethedream.org/react-maintenance-performance-typescript-testing-project-structure/)<br/>[Coding Assignment](https://github.com/Code-the-Dream-School/react/wiki/Lesson-4.1)|
 
 ### Section 5 : React Real World
@@ -55,4 +55,4 @@ Each lesson is an individual assignment, but you will work out of the same repos
 | --- | --- |
 | 17 | **Final Project Work Completion**<br/>[Final Project Grading Rubric](https://github.com/Code-the-Dream-School/react/wiki/Grading-Rubric)|
 |    | **Final Project Presentations**<br/>2 nights of presentations, time TBD |
-|    | **Practicum**<br/>8 week small group project
+|    | **Practicum**<br/>8 week small group project |
