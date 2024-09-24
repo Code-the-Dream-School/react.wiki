@@ -25,7 +25,7 @@ Any component can render other components - that’s **composition**.
 
 A Navigation component can then render that Button - that composes other components:
 
-```
+```jsx
 const Navigation = () => {
   return (
     <>
@@ -38,16 +38,16 @@ const Navigation = () => {
 
 With those components and their composition, we can implement as complicated UI as we want
 
-**Container Components**
+#### Container Components
 
-Compoments can accept a special prop called _children_, for which React has it’s own syntax.
+Components can accept a special prop called `children`, for which React has it’s own syntax.
 
 `const Button = ({ children, onClick }) => <button onClick={onClick}>{children}</button>;`
 
 The children syntax is special and looks like normal HTML tags.  
 Anything can go into children.
 
-```
+```jsx
 const Navigation = () => {
   return (
     <>
@@ -91,7 +91,7 @@ Great, now we have a reusable component! But what if we wanted to reuse this "In
 - [ ] View your application in browser
   - [ ] Verify that your "Add Todo Form" still appears correctly
 
-![To-Do Application with Reusable Component](https://github.com/Code-the-Dream-School/ctd-react-egret/wiki/assets/lesson-1-6/reusable-component.png)
+![To-Do Application with Reusable Component](https://github.com/Code-the-Dream-School/react/wiki/assets/reusable-component.png)
 
 ### Refactor Input with Label to use Component Composition
 
@@ -112,7 +112,7 @@ Great, now we have a reusable component! But what if we wanted to reuse this "In
 - [ ] View your application in browser
   - [ ] Verify that input element is focused on page load
 
-![To-Do Application with Focused Input](https://github.com/Code-the-Dream-School/ctd-react-egret/wiki/assets/lesson-1-6/imperative-focus.png)
+![To-Do Application with Focused Input](https://github.com/Code-the-Dream-School/react/wiki/assets/imperative-focus.png)
 
 Now the input is focused automatically, but what happens when you submit the "Add Todo" form? Focus is lost! Let's update our code so the input element is focused on every render:
 
@@ -146,4 +146,4 @@ Now the input is focused automatically, but what happens when you submit the "Ad
   - [ ] Verify that the corresponding item is removed from the list
   - [ ] Refresh the page and verify that the item is still removed
 
-![To-Do Application with Remove Buttons](https://github.com/Code-the-Dream-School/ctd-react-egret/wiki/assets/lesson-1-6/remove-handler.png)
+![To-Do Application with Remove Buttons](https://github.com/Code-the-Dream-School/react/wiki/assets/remove-handler.png)
