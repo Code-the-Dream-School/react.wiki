@@ -1,12 +1,3 @@
-This lesson will teach you the following:
-
-- Asynchronous Data
-- Conditional Rendering
-- Advanced State
-- Impossible State
-
-## Instructions
-
 ### Overview
 JavaScript is synchronous in nature. This means JavaScript runs code in the sequence they’re written.
 
@@ -267,6 +258,3 @@ We don't want to always show the loading indicator, it should conditionally appe
     - [ ] Reload the page and notice that the loading message is visible
     - [ ] Wait 2 seconds and notice that the loading indicator disappears when the Todo List becomes visible
 
-### Stretch Goals
-
-Work in progress...
