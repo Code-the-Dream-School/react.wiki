@@ -1,11 +1,3 @@
-This lesson will teach you the following:
-
-- Lifting State
-- Controlled Components
-- Props handling
-
-## Instructions
-
 ### Overview
 React has **one-way** data flow (i.e. unidirectional data flow) which means data will flow down from the parent component to the child components. There is a saying “React data flows down, and events flow up”.
 
