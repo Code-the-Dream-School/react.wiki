@@ -1,12 +1,3 @@
-This lesson will teach you the following:
-
-- React Props
-- React State
-- Handler Function
-- Callback handlers
-
-## Instructions
-
 ### Overview
 In HTML, attributes define the properties of the element. Because JSX is an XML markup language, JSX elements can have attributes too. Attributes that you write in JSX elements are passed to the component represented by the element as properties, or props for short. 
 
