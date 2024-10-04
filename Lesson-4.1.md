@@ -2,9 +2,9 @@
 
 This lesson will teach you the following:
 
-* [Performance](https://github.com/Code-the-Dream-School/react-bald-eagle/wiki/Lesson-4.1#performance)
-* [TypeScript](https://github.com/Code-the-Dream-School/react-bald-eagle/wiki/Lesson-4.1#typescript)
-* [Testing](https://github.com/Code-the-Dream-School/react-bald-eagle/wiki/Lesson-4.1#testing)
+* Performance
+* TypeScript
+* Testing
 
 ***
 
