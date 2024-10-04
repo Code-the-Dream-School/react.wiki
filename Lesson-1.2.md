@@ -1,12 +1,3 @@
-This lesson will teach you the following:
-
-- React DOM
-- Component Definition
-- Component Instantiation
-- React Components
-
-## Instructions
-
 ### Overview
 JSX is an XML-based extension to JavaScript which just means it is a way to write JavaScipt code using XML. XML is a standard language similar to HTML that defines other languages. You can think of XML as a cousin to HTML. 
 
