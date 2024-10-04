@@ -1,10 +1,3 @@
-This lesson will teach you the following:
-
-- Airtable
-- Data Fetching
-
-## Instructions
-
 ### Overview
 
 With Hooks, it became possible for function components to manipulate state,
