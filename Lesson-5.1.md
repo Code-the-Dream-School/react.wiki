@@ -1,8 +1,3 @@
-This lesson will teach you the following:
-
-* Sorting
-* Reverse Sorting
-
 ## Introduction
 You may have noticed that the Airtable API returns table records in an arbitrary (random) order by default.
 
