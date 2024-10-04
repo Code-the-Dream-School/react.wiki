@@ -1,12 +1,3 @@
-This lesson will teach you the following:
-
-- Reusable Components
-- Component Composition
-- Imperative React
-- Inline Handler
-
-## Instructions
-
 ### Overview
 
 Design patterns are solution blueprints to common software development problems. In React, they are methods to solve common problems experienced by React developers.
