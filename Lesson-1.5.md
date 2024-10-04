@@ -1,11 +1,3 @@
-This lesson will teach you the following:
-
-- Side-effects
-- Custom Hooks
-- Fragments
-
-## Instructions
-
 ### Overview
 Hooks are functions that are part of the React library which give you access to features of React that were previously only available by extending React.Component class. These features included state and lifecycle as well as refs and caching of function results. 
 
