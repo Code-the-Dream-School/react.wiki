@@ -1,5 +1,4 @@
-This lesson will teach you the following:
-* React Router (a third-party library which you'll learn more about in the next lesson, Lesson 2.1)
+### This lesson will teach you about React Router (a third-party library which you'll learn more about in the next lesson, Lesson 2.1)
 
 ### Overview
 When the web started, most websites consisted of a collection of HTML pages that users could navigate through by requesting and opening separate files. The location of the current file or resource was listed in the browser’s location bar. 
