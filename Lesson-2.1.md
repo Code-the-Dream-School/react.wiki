@@ -8,7 +8,6 @@ The React application that you will be using is a simple number guessing game. T
 
 When you are done the application should have all of the same functionality, but the class components should be refactored to be function components that use the `useState` hook to manage their stateful data.
 
-# Instructions
 ## Overview
 Classes in JavaScript resemble classes in traditional object-oriented languages, such as Java or C, but with some fundamental differences.
 
