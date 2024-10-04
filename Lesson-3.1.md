@@ -1,9 +1,3 @@
-This lesson will teach you the following:
-
-* Cascading Style Sheets (CSS)
-* CSS Modules
-
-## Instructions
 ### Overview
 
 Because React is just JavaScript, you have more options for how to implement style with React than if you were developing an application using plain old HTML and CSS files.
