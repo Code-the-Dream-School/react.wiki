@@ -1,13 +1,3 @@
-This lesson will teach you the following:
-
-- Hello React
-- Project Setup
-- React components
-- JSX in React
-- Lists in React
-
-***
-
 ## Overview
 
 This first lesson is an introduction to React. We are going to be setting up our development environment, learning what React components and JSX are and then finally creating a list component.
