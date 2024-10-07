@@ -163,12 +163,11 @@ The DOM Testing Library is normally not used as a standalone testing library but
 * [ ]  Move the following files into the `components/` directory
   * [ ]  `AddTodoForm.jsx`
   * [ ]  `InputWithLabel.jsx`
-  * [ ]  `TodoContainer.jsx` (stretch goal - you may not have this in your files)
   * [ ]  `TodoList.jsx`
   * [ ]  `TodoListItem.jsx`
   * [ ]  Any CSS modules associated with the components above
 * [ ]  Open `src/App.jsx`
-* [ ]  Update the import path for `TodoContainer.jsx` (stretch goal)
+
 
 ### Install Prop Types Library
 >
@@ -189,7 +188,6 @@ Documentation: <https://github.com/facebook/prop-types?tab=readme-ov-file#usage>
 Repeat the steps above for each of the following components, be sure to use the appropriate key/value pairs depending on the `props` for each:
 
 * [ ]  `InputWithLabel.jsx`
-* [ ]  `TodoContainer.jsx` (stretch goal)
 * [ ]  `TodoList.jsx`
 * [ ]  `TodoListItem.jsx`
 
