@@ -1,4 +1,4 @@
-#### This lesson will teach you about React Router, a third-party library.  In addition to learning how to install this third-party library, you'll learn how to use it as well. 
+#### This assignment will teach you about React Router, a third-party library.  In addition to learning how to install this third-party library, you'll learn how to use it as well. 
 
 ### Overview
 When the web started, most websites consisted of a collection of HTML pages that users could navigate through by requesting and opening separate files. The location of the current file or resource was listed in the browser’s location bar. 
