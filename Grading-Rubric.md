@@ -4,7 +4,7 @@ This sixteen-week project guides students through building a Todo List applicati
 ## Requirements
 ### General
 - [ ] Project is published on public GitHub repository
-- [ ] Project includes "create-react-app" boilerplate structure
+- [ ] Project includes "Vite + React template" boilerplate structure
 - [ ] Project includes necessary dependencies:
      - [ ] "react-router-dom"
      - [ ] "prop-types"
@@ -15,18 +15,18 @@ This sixteen-week project guides students through building a Todo List applicati
 ### Project Structure
 Repository includes `src/` directory with the following structure:
 
-- [ ] `index.js`(application entry-point)
-- [ ] `App.js` (root component)
+- [ ] `index.js` or `main.jsx` (application entry-point)
+- [ ] `App.jsx` (root component)
 - [ ] `components/` directory with the following files:
-     - [ ] `AddTodoForm.js`
-     - [ ] `InputWithLabel.js`
-     - [ ] `TodoList.js`
-     - [ ] `TodoListItem.js`
-     - [ ] (Bonus) `TodoContainer.js`
+     - [ ] `AddTodoForm.jsx`
+     - [ ] `InputWithLabel.jsx`
+     - [ ] `TodoList.jsx`
+     - [ ] `TodoListItem.jsx`
+     - [ ] (Bonus) `TodoContainer.jsx`
      - [ ] One or more CSS modules associated with the components above
 
 ### App Component
-`App.js` contains the following:
+`App.jsx` contains the following:
 
 - [ ] Functional React component named `App`
 - [ ] Return statement that renders the following JSX:
@@ -39,7 +39,7 @@ Repository includes `src/` directory with the following structure:
 ### TodoContainer Component
 > If project is missing (Bonus) `TodoContainer.js`, then apply these requirements to `App.js` instead
 
-`TodoContainer.js` contains the following:
+`TodoContainer.jsx` contains the following:
 
 - [ ] Functional React component named `TodoContainer` with one prop: `tableName`
 - [ ] Correct `propTypes` for the prop(s) listed
