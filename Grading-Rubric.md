@@ -1,5 +1,5 @@
 ## Overview
-This sixteen-week project guides students through building a Todo List application with React. There are some basic requirements (see below) but students are encouraged to use their own creativity and ideas to showcase all the skills they have learned throughout the course.
+This fifteen-week project guides students through building a Todo List application with React. There are some basic requirements (see below) but students are encouraged to use their own creativity and ideas to showcase all the skills they have learned throughout the course.
 
 ## Requirements
 ### General
@@ -130,6 +130,3 @@ Repository includes `src/` directory with the following structure:
      - [ ] Customize input and button styles
      - [ ] Use Media Queries to make sure the application is responsive for all device sizes (mobile, tablet, desktop, etc.)
      - [ ] (Bonus) Add multi-media usage (i.e. iconography)
-
-### Example
-Coming soon...
