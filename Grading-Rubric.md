@@ -5,9 +5,7 @@ This fifteen-week project guides students through building a Todo List applicati
 ### General
 - [ ] Project is published on public GitHub repository
 - [ ] Project includes "Vite + React template" boilerplate structure
-- [ ] Project includes necessary dependencies:
-     - [ ] "react-router-dom"
-     - [ ] "prop-types"
+- [ ] Project includes necessary dependencies
 - [ ] Code compiles without errors
 - [ ] Code executes without run-time errors in the browser
 - [ ] (Bonus) Code compiles and runs without warnings
@@ -22,7 +20,6 @@ Repository includes `src/` directory with the following structure:
      - [ ] `InputWithLabel.jsx`
      - [ ] `TodoList.jsx`
      - [ ] `TodoListItem.jsx`
-     - [ ] (Bonus) `TodoContainer.jsx`
      - [ ] One or more CSS modules associated with the components above
 
 ### App Component
@@ -35,17 +32,9 @@ Repository includes `src/` directory with the following structure:
           - [ ] One route for "home" or "landing" page
           - [ ] One or more routes which render a TodoList component
      - [ ] (Bonus) Navigation menu
-
-### TodoContainer Component
-> If project is missing (Bonus) `TodoContainer.js`, then apply these requirements to `App.js` instead
-
-`TodoContainer.jsx` contains the following:
-
-- [ ] Functional React component named `TodoContainer` with one prop: `tableName`
-- [ ] Correct `propTypes` for the prop(s) listed
 - [ ] State variable named `todoList` with default value of an empty Array (`[]`)
 - [ ] State variable named `isLoading` with default value of `true`
-- [ ] `useEffect` hook with dependency `tableName` (prop) and callback function that does the following:
+- [ ] `useEffect` hook with dependency `tableName` and callback function that does the following:
      - [ ] Using Fetch API, GET table records from Airtable for the given `tableName`
      - [ ] Parse JSON response
      - [ ] Sort response data by one or more properties
