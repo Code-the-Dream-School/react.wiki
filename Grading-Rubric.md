@@ -27,7 +27,6 @@ Repository includes `src/` directory with the following structure:
 
 - [ ] Functional React component named `App`
 - [ ] Return statement that renders the following JSX:
-     - [ ] Router from "react-router-dom"
      - [ ] Switch component with **two or more** Routes that are navigable
           - [ ] One route for "home" or "landing" page
           - [ ] One or more routes which render a TodoList component
@@ -76,7 +75,7 @@ Repository includes `src/` directory with the following structure:
 ### InputWithLabel Component
 `InputWithLabel.js` contains the following:
 
-- [ ] Functional React component named `InputWithLabel` with three props: `todoTitle`, `handleTitleChange`, and `children`
+- [ ] Functional React component named `InputWithLabel` with: `todoTitle`, `handleTitleChange`, and `children`
 - [ ] Correct `propTypes` for the prop(s) listed
 - [ ] Ref for Input element
 - [ ] `useEffect` hook with empty dependency list and callback function that does the following:
@@ -88,7 +87,7 @@ Repository includes `src/` directory with the following structure:
 ### TodoList Component
 `TodoList.js` contains the following:
 
-- [ ] Functional React component named `TodoList` with two props: `todoList` and `onRemoveTodo`
+- [ ] Functional React component named `TodoList` with: `todoList` and `onRemoveTodo`
 - [ ] Correct `propTypes` for the prop(s) listed
 - [ ] Return statement that renders the following JSX:
      - [ ] Unordered list element
@@ -97,7 +96,7 @@ Repository includes `src/` directory with the following structure:
 ### TodoListItem Component
 `TodoListItem.js` contains the following:
 
-- [ ] Functional React component named `TodoListItem` with two props: `todo` and `onRemoveTodo`
+- [ ] Functional React component named `TodoListItem` with: `todo` and `onRemoveTodo`
 - [ ] Correct `propTypes` for the prop(s) listed
 - [ ] Return statement that renders the following JSX:
      - [ ] List-item element
