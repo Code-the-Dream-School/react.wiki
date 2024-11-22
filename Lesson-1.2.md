@@ -56,7 +56,7 @@ The HTML elements you define in your JSX of a component are actually built-in Re
     - [ ] Open `/src/App.jsx`
     - [ ] Cut (copy and remove) the entire `todoList` variable declaration
     - [ ] Open `/src/TodoList.jsx`
-    - [ ] Below the import, paste the `todoList` variable
+    - [ ] Paste the `todoList` variable
 - [ ] Refactor `App.jsx` to use new `TodoList` component (see below)
     - [ ] Open `/src/App.jsx`
     - [ ] Import `TodoList`
